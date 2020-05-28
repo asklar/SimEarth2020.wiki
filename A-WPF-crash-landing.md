@@ -19,3 +19,5 @@ I started researching climate models, how different terrains have different [alb
 [5]: https://docs.microsoft.com/en-us/uwp/toolkits/winui/
 [6]: https://github.com/microsoft/react-native-windows/
 [7]: https://en.wikipedia.org/wiki/Albedo
+
+[Next](The-Grid)
