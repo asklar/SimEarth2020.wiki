@@ -14,3 +14,4 @@ I figured with over a decade in the software industry, I never really gave mysel
 Next year is the 30 year anniversary of Maxis' SimEarth, so I started thinking: what would it take to implement an ecosystem-simulation game similar to SimEarth but updated to take into account today's knowledge about climate change and ecology? Credit where it's due: it's unlikely I'll be able to make the game as compact and efficient as SimEarth was. I think I ran this game on a 80386 SX with a VGA adapter, and the whole game was under 2 MB. It was pretty lo-fi but remember this was supposed to run everywhere and it was also 30 years ago, so…
 Stay tuned
 
+[Next](A-WPF-crash-landing)
